@@ -1,0 +1,17 @@
+[project]
+name = "pytrix"
+version = "0.1.0"
+description = "A matrix homeserver implementation in python (client server API) just for learning purposes"
+readme = "README.md"
+authors = [
+    { name = "SadCryingDuck", email = "271316464+SadCryingDuck@users.noreply.github.com" }
+]
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[project.scripts]
+pytrix = "pytrix:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
