@@ -7,7 +7,10 @@ authors = [
     { name = "SadCryingDuck", email = "271316464+SadCryingDuck@users.noreply.github.com" }
 ]
 requires-python = ">=3.14,<3.15"
-dependencies = []
+dependencies = [
+    "granian>=2.8.1",
+    "litestar>=2.24.0",
+]
 
 [project.scripts]
 pytrix = "pytrix:main"
@@ -18,6 +21,7 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "granian[reload]>=2.8.1",
     "pyrefly>=1.2.0",
     "ruff>=0.16.1",
 ]
